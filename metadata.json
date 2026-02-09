@@ -1,0 +1,7 @@
+{
+  "name": "LingoLive by Chakri Labs",
+  "description": "High-performance, real-time voice-to-voice interpreter between English and Telugu with technical jargon support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
